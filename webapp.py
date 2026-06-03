@@ -487,4 +487,7 @@ st.markdown("""
 <br>
 <p style="text-align:center; color:#3a4060; font-size:0.75rem; font-family:'DM Sans',sans-serif;">
     ⚠️ For educational use only — not a substitute for professional medical advice.
+</p>
+<p style="text-align:center; color:#3a4060; font-size:0.75rem; font-family:'DM Sans',sans-serif;">
+    © 2026 Diwesh · All rights reserved
 </p>""", unsafe_allow_html=True)
