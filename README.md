@@ -25,7 +25,7 @@ A Streamlit web app that predicts heart disease risk using Logistic Regression t
 ## Setup
 
 ```bash
-git clone https://github.com/your-username/heart-disease-prediction.git
+git clone https://github.com/diweshsharma/Heart_Disease_prediction_model
 cd heart-disease-prediction
 
 python -m venv myenv
